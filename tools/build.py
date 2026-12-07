@@ -42,7 +42,7 @@ def page(path, title, desc, body, brief=None):
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<nav class="top" aria-label="Main"><div class="wrap"><a class="logo" href="/">PAHub<span>.ai</span></a>
+<nav class="top" aria-label="Main"><div class="wrap"><a class="logo" href="/"><picture><source srcset="/assets/pahub-mark-192.webp" type="image/webp"><img src="/assets/pahub-mark-96.png" alt="" width="44" height="44"></picture><span class="wm">PAHub<span>.ai</span></span></a>
 <ul>{nav}<li><a class="cta" href="/#brief">Start a brief</a></li></ul></div></nav>
 <main id="main">
 {body}
@@ -50,7 +50,7 @@ def page(path, title, desc, body, brief=None):
 <footer class="band"><div class="wrap">
 <div><b>PAHub.ai</b> · Specialist PAs, found and looked after<br><a href="mailto:{EMAIL}">{EMAIL}</a></div>
 <div class="links"><a href="/for-pas/">Apply as a PA</a><a href="/privacy/">Privacy</a></div>
-<div class="endorse"><img src="/assets/nightingale-96.png" alt="" width="28" height="28"><span>A Nightingale product</span></div>
+<div class="endorse"><img src="/assets/nightingale-bird-96.png" alt="" width="32" height="48"><span>a Nightingale</span></div>
 </div></footer>
 {cfg}
 <script src="/assets/site.js" defer></script>
