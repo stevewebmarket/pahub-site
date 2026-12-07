@@ -109,7 +109,7 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 <p class="lead">PAHub places senior specialist PAs with people whose work is too important for a temp agency or a freelancer marketplace. You tell us what you need. We find up to three people who can do it and want to. Then we stay with you until it works.</p>
 <ul class="points">
 <li>A private roster. No browsing, no bidding.</li>
-<li>Every PA must pass the PAHub Challenge. Few will.</li>
+<li>You only meet PAs who passed the PAHub Challenge. Most applicants won't.</li>
 <li>Matched on what they can do and what they want to do.</li>
 </ul>
 </div>
@@ -164,7 +164,7 @@ page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assist
 <h1>Aircraft leasing PAs who already speak lessor</h1>
 <p class="lead">Senior PAs who know deal closings, lease transitions and three time zones, and who actually want to work in aviation finance. You meet up to three. Never a list of freelancers.</p>
 <ul class="points">
-<li>Every PA must pass the PAHub Challenge. Few will.</li>
+<li>You only meet PAs who passed the PAHub Challenge. Most applicants won't.</li>
 <li>Matched on what they can do and what they want to do.</li>
 <li>We look after your new PA until you are comfortable.</li>
 </ul>
@@ -210,7 +210,7 @@ page("/family-office-pa/", "Family office PA | Private PAs for principals and fa
 <p class="lead">Senior PAs for principals, families and family offices: diaries across several homes, staff, advisers and travel, handled with complete discretion. Languages are part of the brief. You meet up to three.</p>
 <ul class="points">
 <li>Nobody's details are ever on show, yours or theirs.</li>
-<li>Every PA must pass the PAHub Challenge. Few will.</li>
+<li>You only meet PAs who passed the PAHub Challenge. Most applicants won't.</li>
 <li>We look after your new PA until you are comfortable.</li>
 </ul>
 </div>
