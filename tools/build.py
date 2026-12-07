@@ -89,7 +89,7 @@ FEE = """<section class="band green"><div class="wrap split">
 <details><summary>Can I browse your PAs?</summary><p>No. The roster is private, so nobody's details are on show. We do the searching and you meet a shortlist.</p></details>
 <details><summary>Do you only do permanent hires?</summary><p>Mostly. For a single deal, project or busy season, tell us in the brief and we will say honestly whether we can help.</p></details>
 <details><summary>Remote, hybrid or on site?</summary><p>Any of them. We only shortlist people who want the arrangement you offer.</p></details>
-<details><summary>Where do you work?</summary><p>Anywhere English is the working language, with Spanish next. Many of our PAs work across several languages and time zones.</p></details>
+<details><summary>Where do you work?</summary><p>Anywhere English is the working language, with Spanish next. We look for PAs who work across several languages and time zones.</p></details>
 </div></div></section>"""
 
 # ---------------- Home
@@ -109,7 +109,7 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 <p class="lead">PAHub places senior specialist PAs with people whose work is too important for a temp agency or a freelancer marketplace. You tell us what you need. We find up to three people who can do it and want to. Then we stay with you until it works.</p>
 <ul class="points">
 <li>A private roster. No browsing, no bidding.</li>
-<li>Every PA has passed the PAHub Challenge. Almost nobody does.</li>
+<li>Every PA must pass the PAHub Challenge. Few will.</li>
 <li>Matched on what they can do and what they want to do.</li>
 </ul>
 </div>
@@ -132,7 +132,7 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 
 <section class="band blue"><div class="wrap">
 <h2>Specialists, not generalists</h2>
-<p style="margin-top:12px;max-width:44em">We start with a few worlds we know well, and take on a small number of searches at a time.</p>
+<p style="margin-top:12px;max-width:44em">We are starting with a few specialist worlds, and take on a small number of searches at a time.</p>
 <div class="cols">
 <div class="card"><h3>Aircraft leasing</h3><p>PAs who already know deal closings, lease transitions and three time zones.</p><a class="more" href="/aircraft-leasing-pa/">Aircraft leasing PAs</a></div>
 <div class="card"><h3>Family offices</h3><p>Discreet, multilingual PAs for principals, families and private offices.</p><a class="more" href="/family-office-pa/">Family office PAs</a></div>
@@ -141,7 +141,7 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 
 <section class="band"><div class="wrap split">
 <div><h2>Almost impossible to get in</h2>
-<p style="margin-top:12px">Every PA on the roster has passed the PAHub Challenge: a live video interview about what they want from work, a specialist skills test, a paid real task done live, a reliability check, references and ID, and a final human decision.</p>
+<p style="margin-top:12px">Every PA must pass the PAHub Challenge before joining the roster: a live video interview about what they want from work, a specialist skills test, a paid real task done live, a reliability check, references and ID, and a final human decision.</p>
 <p>It is deliberately hard. That is the point.</p></div>
 <div class="card"><h3>Are you a senior PA?</h3><p>If you are excellent at what you do and know exactly who you want to do it for, take the Challenge.</p><a class="more" href="/for-pas/">Apply as a PA</a></div>
 </div></section>
@@ -164,7 +164,7 @@ page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assist
 <h1>Aircraft leasing PAs who already speak lessor</h1>
 <p class="lead">Senior PAs who know deal closings, lease transitions and three time zones, and who actually want to work in aviation finance. You meet up to three. Never a list of freelancers.</p>
 <ul class="points">
-<li>Every PA has passed the PAHub Challenge. Almost nobody does.</li>
+<li>Every PA must pass the PAHub Challenge. Few will.</li>
 <li>Matched on what they can do and what they want to do.</li>
 <li>We look after your new PA until you are comfortable.</li>
 </ul>
@@ -184,7 +184,7 @@ page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assist
 </ul></div></section>
 
 <section class="band blue"><div class="wrap">
-<h2>Why lessors use PAHub</h2>
+<h2>Why PAHub for lessors</h2>
 <div class="cols">
 <div><h3>They want your world</h3><p>Our interview finds out what each PA wants from their career. You only meet people who chose aviation finance, not people who will tolerate it.</p></div>
 <div><h3>Tested in the work</h3><p>Every candidate is tested on aviation finance tasks and does a paid real task live before they reach the roster.</p></div>
@@ -207,10 +207,10 @@ page("/family-office-pa/", "Family office PA | Private PAs for principals and fa
 <div>
 <p class="eyebrow">Family offices and private clients</p>
 <h1>A private PA who runs your world quietly</h1>
-<p class="lead">Senior PAs for principals, families and family offices: diaries across several homes, staff, advisers and travel, handled with complete discretion. Many speak two or three languages. You meet up to three.</p>
+<p class="lead">Senior PAs for principals, families and family offices: diaries across several homes, staff, advisers and travel, handled with complete discretion. Languages are part of the brief. You meet up to three.</p>
 <ul class="points">
 <li>Nobody's details are ever on show, yours or theirs.</li>
-<li>Every PA has passed the PAHub Challenge. Almost nobody does.</li>
+<li>Every PA must pass the PAHub Challenge. Few will.</li>
 <li>We look after your new PA until you are comfortable.</li>
 </ul>
 </div>
@@ -229,7 +229,7 @@ page("/family-office-pa/", "Family office PA | Private PAs for principals and fa
 </ul></div></section>
 
 <section class="band blue"><div class="wrap">
-<h2>Why families use PAHub</h2>
+<h2>Why PAHub for families</h2>
 <div class="cols">
 <div><h3>Chosen for fit</h3><p>We match on character as much as skill: how they work, who they want to work for, and how they fit a household.</p></div>
 <div><h3>Checked properly</h3><p>Live interview, a paid real task, references and ID checked before anyone reaches the roster.</p></div>
@@ -240,10 +240,10 @@ page("/family-office-pa/", "Family office PA | Private PAs for principals and fa
 
 # ---------------- For PAs
 page("/for-pas/", "Apply as a PA | The PAHub Challenge | PAHub.ai",
-     "Senior specialist PAs: take the PAHub Challenge. A private roster, work you actually want, and clients who value you. Almost nobody gets in.",
+     "Senior specialist PAs: take the PAHub Challenge. A private roster, work you actually want, and clients who value you. Few will get in.",
      f"""<header class="band hero"><div class="wrap narrow">
 <p class="eyebrow">For senior PAs</p>
-<h1>Almost nobody gets in. That's why it's worth it.</h1>
+<h1>Few will get in. That's why it's worth it.</h1>
 <p class="lead">PAHub is a private roster of senior specialist PAs. We don't list you on a marketplace or make you bid. We find out what you are brilliant at and who you want to work for, and only put you forward for roles you would choose.</p>
 </div></header>
 
