@@ -149,12 +149,13 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 {FEE}""", home_brief)
 
 # ---------------- Aircraft leasing
-air_brief = {"title": "aviation finance PA", "hello": "Hello. We place senior PAs with aircraft lessors. Five quick questions and you will have a written brief.", "q": [
+air_brief = {"title": "aviation finance PA", "hello": "Hello. We place senior PAs with aircraft lessors. Six quick questions and you will have a written brief.", "q": [
     {"k": "Supports", "q": "Who will the PA support?", "o": ["CEO or founder", "A deal or leasing team", "Board and investors", "Several executives"]},
     {"k": "Focus", "q": "Which part of the work matters most?", "o": ["Deal closings", "Lease transitions", "Board and investor work", "Travel and diary"]},
     {"k": "Time zones", "q": "Which time zones do you work across?", "o": ["Europe only", "Europe and Asia", "Europe and the Americas", "All three"]},
     {"k": "Ideal person", "q": "What kind of person would do brilliantly here?", "o": ["Calm under deal pressure", "Detail-obsessed", "A connector who manages people", "Grows into operations"]},
-    {"k": "Arrangement", "q": "How do you want them to work?", "o": ["Permanent, in the office", "Permanent, hybrid", "Permanent, remote", "Not sure yet"]}]}
+    {"k": "Arrangement", "q": "How do you want them to work?", "o": ["Permanent, in the office", "Permanent, hybrid", "Permanent, remote", "Not sure yet"]},
+    {"k": "Salary band", "q": "Roughly what salary band do you have in mind?", "o": ["Under €50k", "€50k to €70k", "€70k to €90k", "Over €90k or not sure"]}]}
 
 page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assistants for lessors | PAHub.ai",
      "Senior PAs and executive assistants for aircraft lessors: deal closings, lease transitions, board work and diaries across time zones. A private search with up to three candidates.",
@@ -194,12 +195,13 @@ page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assist
 {FEE}""", air_brief)
 
 # ---------------- Family office
-fo_brief = {"title": "family office PA", "hello": "Hello. We place senior PAs with principals and family offices. Five quick questions and you will have a written brief.", "q": [
+fo_brief = {"title": "family office PA", "hello": "Hello. We place senior PAs with principals and family offices. Six quick questions and you will have a written brief.", "q": [
     {"k": "Supports", "q": "Who will the PA support?", "o": ["The principal", "The principal and family", "The family office team", "Several family members"]},
     {"k": "Focus", "q": "Which part of the work matters most?", "o": ["Diary and travel", "Homes and household staff", "Advisers, banks and lawyers", "Events and family life"]},
     {"k": "Languages", "q": "Which languages do they need?", "o": ["English only", "English and Spanish", "English and another language", "Several languages"]},
     {"k": "Where", "q": "Where is the work based?", "o": ["One home or office", "Several countries", "Travelling with the family", "Mostly remote"]},
-    {"k": "Ideal person", "q": "What kind of person would do brilliantly here?", "o": ["Utterly discreet", "Unflappable", "Runs things without being asked", "Warm with the whole family"]}]}
+    {"k": "Ideal person", "q": "What kind of person would do brilliantly here?", "o": ["Utterly discreet", "Unflappable", "Runs things without being asked", "Warm with the whole family"]},
+    {"k": "Salary band", "q": "Roughly what salary band do you have in mind?", "o": ["Under €45k", "€45k to €65k", "€65k to €90k", "Over €90k or not sure"]}]}
 
 page("/family-office-pa/", "Family office PA | Private PAs for principals and families | PAHub.ai",
      "Discreet, senior and often multilingual PAs for principals, families and single family offices. A private search, up to three candidates, and support until it works.",
@@ -281,6 +283,8 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
      f"""<section class="band"><div class="wrap narrow prose">
 <h1 style="color:var(--hb)">Privacy</h1>
 <p>Last updated {UPDATED}.</p>
+<h2>Who we are</h2>
+<p>PAHub.ai is run by Stephen O'Connor, based in Spain. He is responsible for your information (the data controller). Contact: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>What we collect</h2>
 <p>Only what you choose to send us: the brief you send by email, your application if you are a PA, and any emails, calls or documents that follow. This website does not use cookies, analytics or tracking. Fonts are loaded from Google Fonts, which sees your IP address when the page loads.</p>
 <h2>Why we use it</h2>
@@ -294,7 +298,7 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
 <h2>How long we keep it</h2>
 <p>Client briefs: for as long as we work together and up to two years after. PA applications: for as long as you are on the roster or under consideration, and up to two years after our last contact. Ask us to delete your information at any time.</p>
 <h2>Your rights</h2>
-<p>You can ask to see, correct, delete or take a copy of your information, or object to how we use it, by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. You can also complain to your data protection authority.</p>
+<p>You can ask to see, correct, delete or take a copy of your information, or object to how we use it, by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. You can also complain to your data protection authority. In Spain that is the Agencia Española de Protección de Datos (aepd.es).</p>
 </div></section>""")
 
 # ---------------- 404
