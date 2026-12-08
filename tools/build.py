@@ -286,7 +286,11 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
 <h2>Why we use it</h2>
 <ul><li>Clients: to understand the role, run your search and look after the placement.</li>
 <li>PAs: to assess your application, run the PAHub Challenge and put you forward for roles you want. We never share your details with a client without telling you first.</li></ul>
-<p>We use AI tools to help with this work. People make every decision about who is shortlisted or certified.</p>
+<h2 id="ai">How we use AI</h2>
+<ul><li>We use AI tools to help with research, drafting and organising searches and applications.</li>
+<li>A person makes every decision about who is shortlisted, put forward or certified. No decision about you is made by AI alone.</li>
+<li>The brief on this website is a set of fixed questions, not an AI chat. Your answers go to us by email.</li>
+<li>If we ever use an AI-written message or an AI voice when talking with you, we say so clearly, for example "Steve (AI voice)".</li></ul>
 <h2>How long we keep it</h2>
 <p>Client briefs: for as long as we work together and up to two years after. PA applications: for as long as you are on the roster or under consideration, and up to two years after our last contact. Ask us to delete your information at any time.</p>
 <h2>Your rights</h2>
