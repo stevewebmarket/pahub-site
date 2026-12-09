@@ -116,6 +116,8 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 {chat("Tell us what you need", "Two minutes. We turn your answers into a written brief.")}
 </div></header>
 
+<div class="band photo-band"><div class="wrap"><img class="photo" src="/assets/img/home-1000.webp" srcset="/assets/img/home-1000.webp 1000w, /assets/img/home-2000.webp 2000w" sizes="(min-width:1260px) 1180px, 92vw" width="2000" height="712" alt="A PA on the phone in a bright, modern office" decoding="async"></div></div>
+
 <section class="band"><div class="wrap split">
 <div><h2>Replace your secretary, hand-held</h2>
 <p style="margin-top:12px">Hiring a new right hand is a risk most busy people put off. So we don't just send CVs. A named lead runs your search from first call to the day you no longer need us, with AI doing the legwork in the background.</p>
@@ -134,9 +136,9 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 <h2>Specialists, not generalists</h2>
 <p style="margin-top:12px;max-width:44em">We are starting with a few specialist worlds, and take on a small number of searches at a time.</p>
 <div class="cols">
-<div class="card"><h3>Aircraft leasing</h3><p>PAs who already know deal closings, lease transitions and three time zones.</p><a class="more" href="/aircraft-leasing-pa/">Aircraft leasing PAs</a></div>
-<div class="card"><h3>Family offices</h3><p>Discreet, multilingual PAs for principals, families and private offices.</p><a class="more" href="/family-office-pa/">Family office PAs</a></div>
-<div class="card"><h3>Something else?</h3><p>If your world needs a specialist, tell us in the brief. We will say honestly if we are the right people.</p><a class="more" href="#brief">Start a brief</a></div>
+<div class="card has-img"><img class="card-img" src="/assets/img/card-airliner-900.webp" width="900" height="600" alt="An airliner parked on the tarmac" loading="lazy" decoding="async"><h3>Aircraft leasing</h3><p>PAs who already know deal closings, lease transitions and three time zones.</p><a class="more" href="/aircraft-leasing-pa/">Aircraft leasing PAs</a></div>
+<div class="card has-img"><img class="card-img" src="/assets/img/card-villa-900.webp" width="900" height="600" alt="A modern family home at dusk" loading="lazy" decoding="async"><h3>Family offices</h3><p>Discreet, multilingual PAs for principals, families and private offices.</p><a class="more" href="/family-office-pa/">Family office PAs</a></div>
+<div class="card has-img"><img class="card-img" src="/assets/img/card-city-900.webp" width="900" height="600" alt="Glass office towers against a blue sky" loading="lazy" decoding="async"><h3>Something else?</h3><p>If your world needs a specialist, tell us in the brief. We will say honestly if we are the right people.</p><a class="more" href="#brief">Start a brief</a></div>
 </div></div></section>
 
 <section class="band"><div class="wrap split">
@@ -172,6 +174,8 @@ page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assist
 </div>
 {chat("Tell us about the role", "Two minutes. We turn your answers into a written brief.")}
 </div></header>
+
+<div class="band photo-band"><div class="wrap"><img class="photo" src="/assets/img/aircraft-1000.webp" srcset="/assets/img/aircraft-1000.webp 1000w, /assets/img/aircraft-2000.webp 2000w" sizes="(min-width:1260px) 1180px, 92vw" width="2000" height="712" alt="A business jet on the apron under a clear blue sky" decoding="async"></div></div>
 
 <section class="band"><div class="wrap">
 <h2>What an aviation finance PA handles for you</h2>
@@ -219,6 +223,8 @@ page("/family-office-pa/", "Family office PA | Private PAs for principals and fa
 {chat("Tell us about the role", "Two minutes. We turn your answers into a written brief.")}
 </div></header>
 
+<div class="band photo-band"><div class="wrap"><img class="photo" src="/assets/img/family-1000.webp" srcset="/assets/img/family-1000.webp 1000w, /assets/img/family-2000.webp 2000w" sizes="(min-width:1260px) 1180px, 92vw" width="2000" height="712" alt="A quiet home office lined with books" decoding="async"></div></div>
+
 <section class="band"><div class="wrap">
 <h2>What a family office PA handles for you</h2>
 <ul class="tasks">
@@ -248,6 +254,8 @@ page("/for-pas/", "Apply as a PA | The PAHub Challenge | PAHub.ai",
 <h1>Not everyone will pass. That's why it's worth it.</h1>
 <p class="lead">PAHub is a private roster of senior specialist PAs. We don't list you on a marketplace or make you bid. We find out what you are brilliant at and who you want to work for, and only put you forward for roles you would choose.</p>
 </div></header>
+
+<div class="band photo-band"><div class="wrap"><img class="photo" src="/assets/img/for-pas-1000.webp" srcset="/assets/img/for-pas-1000.webp 1000w, /assets/img/for-pas-2000.webp 2000w" sizes="(min-width:1260px) 1180px, 92vw" width="2000" height="712" alt="A tidy desk with a laptop, notebook and coffee" decoding="async"></div></div>
 
 <section class="band"><div class="wrap narrow">
 <h2>The PAHub Challenge</h2>

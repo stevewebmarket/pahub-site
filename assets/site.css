@@ -112,3 +112,9 @@ footer a.endorse{display:inline-flex;align-items:flex-start;gap:6px;color:var(--
 @media(prefers-reduced-motion:reduce){.prog i{transition:none}}
 .hero .chat a:not(.btn){color:var(--hb)}
 @media(max-width:700px){html,body{font-size:16px}}
+.photo-band{padding-block:0}
+.hero+.photo-band{background:linear-gradient(var(--hb) 50%,var(--w) 50%)}
+img.photo{display:block;width:100%;height:auto;aspect-ratio:1180/420;object-fit:cover;border-radius:16px;background:var(--bbg)}
+@media(max-width:700px){img.photo{aspect-ratio:16/10;border-radius:12px}}
+.card.has-img{padding-top:0;overflow:hidden}
+.card-img{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 10px;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--bbg)}
