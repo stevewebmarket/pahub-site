@@ -300,6 +300,15 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
 <h2>Why we use it</h2>
 <ul><li>Clients: to understand the role, run your search and look after the placement.</li>
 <li>PAs: to assess your application, run the PAHub Challenge and put you forward for roles you want. We never share your details with a client without telling you first.</li></ul>
+<h2>Our legal basis</h2>
+<ul><li>Clients: to take steps you ask for before a contract, and then to carry out our contract with you.</li>
+<li>PAs: our legitimate interest in assessing applications, and your consent for videos, reference checks and each time we put you forward to a client. You can withdraw consent at any time.</li>
+<li>Records we must keep by law, such as invoices: legal obligation.</li></ul>
+<h2>Who we share it with</h2>
+<ul><li>A client, only for a role you have agreed to be put forward for. The client must use your information only for that role and delete it if they don't hire you.</li>
+<li>Service providers who help us run PAHub: Google Workspace (email and documents), GitHub (hosts this website, which stores no personal data), Google Fonts (see above) and Anthropic (the AI tools described below). They act on our instructions.</li>
+<li>Some of these providers may process data outside the EU. When they do, it is protected by the EU's approved safeguards, such as the EU-US Data Privacy Framework or standard contractual clauses.</li>
+<li>We never sell your information.</li></ul>
 <h2 id="ai">How we use AI</h2>
 <ul><li>We use AI tools to help with research, drafting and organising searches and applications.</li>
 <li>A person makes every decision about who is shortlisted, put forward or certified. No decision about you is made by AI alone.</li>
