@@ -109,7 +109,7 @@ page("/", "PAHub.ai | Specialist PAs, found for you and looked after",
 <p class="lead">PAHub places senior specialist PAs with people whose work is too important for a temp agency or a freelancer marketplace. You tell us what you need. We find up to three people who can do it and want to. Then we stay with you until it works.</p>
 <ul class="points">
 <li>A private roster. No browsing, no bidding.</li>
-<li>You only meet PAs who passed the PAHub Challenge. Not everyone will pass.</li>
+<li>You only meet PAs who passed the PAHub Challenge. It is demanding, and anyone who doesn't pass waits six months before they can try again. <a href="/challenge/">How the Challenge works</a></li>
 <li>Matched on what they can do and what they want to do.</li>
 </ul>
 </div>
@@ -167,7 +167,7 @@ page("/aircraft-leasing-pa/", "Aircraft leasing PA | Specialist executive assist
 <h1>Aircraft leasing PAs who already speak lessor</h1>
 <p class="lead">Senior PAs who know deal closings, lease transitions and three time zones, and who actually want to work in aviation finance. You meet up to three. Never a list of freelancers.</p>
 <ul class="points">
-<li>You only meet PAs who passed the PAHub Challenge. Not everyone will pass.</li>
+<li>You only meet PAs who passed the PAHub Challenge. It is demanding, and anyone who doesn't pass waits six months before they can try again. <a href="/challenge/">How the Challenge works</a></li>
 <li>Matched on what they can do and what they want to do.</li>
 <li>We look after your new PA until you are comfortable.</li>
 </ul>
@@ -216,7 +216,7 @@ page("/family-office-pa/", "Family office PA | Private PAs for principals and fa
 <p class="lead">Senior PAs for principals, families and family offices: diaries across several homes, staff, advisers and travel, handled with complete discretion. Languages are part of the brief. You meet up to three.</p>
 <ul class="points">
 <li>Nobody's details are ever on show, yours or theirs.</li>
-<li>You only meet PAs who passed the PAHub Challenge. Not everyone will pass.</li>
+<li>You only meet PAs who passed the PAHub Challenge. It is demanding, and anyone who doesn't pass waits six months before they can try again. <a href="/challenge/">How the Challenge works</a></li>
 <li>We look after your new PA until you are comfortable.</li>
 </ul>
 </div>
@@ -320,12 +320,48 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
 <p>You can ask to see, correct, delete or take a copy of your information, or object to how we use it, by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. You can also complain to your data protection authority. In Spain that is the Agencia Española de Protección de Datos (aepd.es).</p>
 </div></section>""")
 
+# ---------------- The Challenge (client-facing explainer)
+page("/challenge/", "The PAHub Challenge | How we vet every PA | PAHub.ai",
+     "Every PA on the PAHub roster has passed the PAHub Challenge: a live interview, a specialist test, a real task, reliability checks, references and ID, and a final human decision.",
+     """<header class="band hero"><div class="wrap narrow">
+<p class="eyebrow">How we vet every PA</p>
+<h1>The PAHub Challenge</h1>
+<p class="lead">Every PA you meet through PAHub has passed it. It is demanding on purpose, so that the people you meet can already do the job you need done.</p>
+</div></header>
+
+<section class="band"><div class="wrap narrow">
+<h2>What every PA goes through</h2>
+<ol class="gates">
+<li><div><b>A live video interview.</b> Why they do this work, what they are great at and who they want to work for. Nothing to prepare, and follow-up questions built from their own answers.</div></li>
+<li><div><b>A specialist test.</b> Set for the field they want to work in, such as lease closings for aircraft lessors or running several homes for a family office.</div></li>
+<li><div><b>A real task, done live.</b> Timed, on a shared screen, explained aloud, with questions from the interviewer.</div></li>
+<li><div><b>Reliability.</b> Did they turn up on time, reply when they said they would, and do what they said? We measure it rather than ask.</div></li>
+<li><div><b>References and ID.</b> Two references by phone, ID and right to work checked.</div></li>
+<li><div><b>A final decision by a person.</b> Never by software.</div></li>
+</ol></div></section>
+
+<section class="band blue"><div class="wrap narrow">
+<h2>Why it can't be faked</h2>
+<p style="margin-top:12px">Everything after the first application is live, on camera and timed, with follow-up questions from a person. The tasks change regularly and are never published. A PA can't hand the Challenge to someone else or to an AI tool.</p>
+<h2 style="margin-top:28px">If a PA doesn't pass</h2>
+<p style="margin-top:12px">They get a short, honest reason in writing, and they wait six months before they can apply again. That keeps the roster to people who are ready now.</p>
+<h2 style="margin-top:28px">Who decides</h2>
+<p style="margin-top:12px">A person scores every stage against a written set of standards. AI may help take notes. It never decides who passes. More in our <a href="/privacy/">privacy notice</a>.</p>
+</div></section>
+
+<section class="band"><div class="wrap narrow">
+<h2>Ready to meet them?</h2>
+<p style="margin-top:12px">Tell us what you need and we will find up to three Challenge-certified PAs who can do it and want to.</p>
+<p style="margin-top:18px"><a class="btn go" href="/#brief">Start a brief</a></p>
+<p style="margin-top:14px">Are you a senior PA? <a href="/for-pas/">Take the Challenge</a>.</p>
+</div></section>""")
+
 # ---------------- 404
 page("/404.html", "Page not found | PAHub.ai", "Page not found.",
      """<section class="band"><div class="wrap narrow"><h1 style="color:var(--hb)">That page isn't here</h1><p style="margin-top:12px"><a href="/">Go to the home page</a> or <a href="/#brief">start a brief</a>.</p></div></section>""")
 
 # ---------------- robots, sitemap, CNAME
-urls = ["/", "/aircraft-leasing-pa/", "/family-office-pa/", "/for-pas/", "/privacy/"]
+urls = ["/", "/aircraft-leasing-pa/", "/family-office-pa/", "/for-pas/", "/challenge/", "/privacy/"]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                   "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{UPDATED}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
