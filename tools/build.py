@@ -48,7 +48,7 @@ def page(path, title, desc, body, brief=None):
 {body}
 </main>
 <footer class="band"><div class="wrap">
-<div><b>PAHub.ai</b> · Specialist PAs, found and looked after<br><a href="mailto:{EMAIL}">{EMAIL}</a></div>
+<div><b>PAHub.ai</b> · Specialist PAs, found and looked after<br><a href="mailto:{EMAIL}">{EMAIL}</a><br><small class="copy">© 2026 Stephen O'Connor. All rights reserved.</small></div>
 <div class="links"><a href="/for-pas/">Apply as a PA</a><a href="/privacy/">Privacy</a></div>
 <a class="endorse" href="https://nightingales.ai/"><img src="/assets/nightingale-bird-96.png" alt="" width="28" height="42"><span><span class="a">a</span> <span class="n">Nightingale</span></span></a>
 </div></footer>
