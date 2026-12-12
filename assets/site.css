@@ -102,7 +102,7 @@ footer{background:var(--w);color:var(--tb);font-size:16px;border-top:1px solid v
 footer.band{padding-block:24px}
 footer a{color:var(--hb)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;align-items:center}
-footer .copy{font-size:15px;color:var(--tb)}
+footer .copy{font-size:16px;color:var(--tb)}
 footer .links{display:flex;gap:8px 20px;flex-wrap:wrap}
 footer a.endorse{display:inline-flex;align-items:flex-start;gap:6px;color:var(--tb);font-size:16px;line-height:16px;text-decoration:none;min-height:44px;padding:1px 2px}
 .endorse img{width:28px;height:42px;display:block}
