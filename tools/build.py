@@ -49,7 +49,7 @@ def page(path, title, desc, body, brief=None):
 </main>
 <footer class="band"><div class="wrap">
 <div><b>PAHub.ai</b> · Specialist PAs, found and looked after<br><a href="mailto:{EMAIL}">{EMAIL}</a></div>
-<div class="links"><a href="/for-pas/">Apply as a PA</a><a href="/privacy/">Privacy</a></div>
+<div class="links"><a href="/for-pas/">Apply as a PA</a><a href="https://stephenoconnor.ai/help/?from=pahub">Not buying? You can still help</a><a href="/privacy/">Privacy</a></div>
 <a class="endorse" href="https://nightingales.ai/"><img src="/assets/nightingale-bird-96.png" alt="" width="28" height="42"><span><span class="a">a</span> <span class="n">Nightingale</span></span></a>
 </div></footer>
 {cfg}
@@ -283,7 +283,7 @@ page("/for-pas/", "Apply as a PA | The PAHub Challenge | PAHub.ai",
 <label><span>What do you want to do next, and who for?</span><span class="hint">This matters more than your CV.</span><textarea name="wants" required></textarea></label>
 <label><span>LinkedIn profile (optional)</span><input name="linkedin" type="url" inputmode="url"></label>
 <div><button class="btn go" type="submit">Send my application</button></div>
-<p class="after" hidden>Your email should now be open with your application filled in. Press send, and attach your CV if you like. If nothing opened, email us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p class="after" hidden>Your email should now be open with your application filled in. Press send, and attach your CV if you like. If nothing opened, <button type="button" class="btn" data-act="copy-application">Copy my application</button> and email it to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </form>
 <p style="margin-top:14px;font-size:15px">How we use what you send: <a href="/privacy/">privacy notice</a>.</p>
 </div></section>""")
@@ -292,7 +292,7 @@ page("/for-pas/", "Apply as a PA | The PAHub Challenge | PAHub.ai",
 page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you send us.",
      f"""<section class="band"><div class="wrap narrow prose">
 <h1 style="color:var(--hb)">Privacy</h1>
-<p>Last updated {UPDATED}.</p>
+<p>Last updated 2026-12-10.</p>
 <h2>Who we are</h2>
 <p>PAHub.ai is run by Stephen O'Connor, based in Spain. He is responsible for your information (the data controller). Contact: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>What we collect</h2>
@@ -358,7 +358,13 @@ page("/challenge/", "The PAHub Challenge | How we vet every PA | PAHub.ai",
 
 # ---------------- 404
 page("/404.html", "Page not found | PAHub.ai", "Page not found.",
-     """<section class="band"><div class="wrap narrow"><h1 style="color:var(--hb)">That page isn't here</h1><p style="margin-top:12px"><a href="/">Go to the home page</a> or <a href="/#brief">start a brief</a>.</p></div></section>""")
+     """<section class="band"><div class="wrap narrow"><h1 style="color:var(--hb)">That page isn't here</h1><p style="margin:12px 0 18px">The address may have changed. Tell us who you need and we will take it from there.</p><p><a class="btn go" href="/#brief">Start a brief</a></p><p style="margin-top:16px"><a href="/for-pas/">I'm a PA looking for work</a></p></div></section>""")
+
+# ---------------- Where to report a security problem (renew the date every year)
+(ROOT / ".well-known").mkdir(exist_ok=True)
+(ROOT / ".well-known" / "security.txt").write_text(
+    f"Contact: mailto:{EMAIL}\nExpires: 2027-12-01T00:00:00.000Z\nPreferred-Languages: en\nCanonical: {SITE}/.well-known/security.txt\n")
+(ROOT / ".nojekyll").touch()  # GitHub Pages hides folders that start with a dot without this
 
 # ---------------- robots, sitemap, CNAME
 urls = ["/", "/aircraft-leasing-pa/", "/family-office-pa/", "/for-pas/", "/challenge/", "/privacy/"]

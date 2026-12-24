@@ -1,0 +1,4 @@
+Contact: mailto:hello@pahub.ai
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://pahub.ai/.well-known/security.txt

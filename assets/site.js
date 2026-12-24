@@ -41,10 +41,15 @@ if(chat){
 // PA application
 const f=document.getElementById('apply');
 if(f){
+  let typed='';
+  f.querySelector('[data-act=copy-application]').addEventListener('click',e=>{
+    navigator.clipboard&&navigator.clipboard.writeText(typed).then(()=>{e.target.textContent='Copied'});
+  });
   f.addEventListener('submit',e=>{
     e.preventDefault();
     const d=new FormData(f);const L=[];
     for(const [k,v] of d.entries()){const lab=f.querySelector('[name="'+k+'"]').closest('label').querySelector('span').textContent.trim();L.push(lab+':\n'+v+'\n')}
+    typed=L.join('\n');
     location.href=mail('PAHub Challenge application: '+(d.get('name')||''),L.join('\n'));
     f.querySelector('.after').hidden=false;
   });
