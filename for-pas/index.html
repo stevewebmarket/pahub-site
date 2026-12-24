@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "PAHub.ai", "url": "https://pahub.ai/", "logo": "https://pahub.ai/assets/icon-512.png", "email": "hello@pahub.ai", "description": "Specialist PA search for executives, lessors and family offices."}</script>
 </head>
 <body>
@@ -52,6 +52,7 @@
 <p style="margin-top:12px">We open a small number of Challenge places at a time, starting with aviation finance and family offices. Tell us about yourself and we will reply when a place opens.</p>
 <form class="apply" id="apply">
 <label><span>Your name</span><input name="name" required autocomplete="name"></label>
+<label><span>Your email</span><input name="email" type="email" required autocomplete="email"></label>
 <label><span>Where you are based</span><input name="location" required autocomplete="address-level2"></label>
 <label><span>Your specialism</span><select name="specialism" required><option value="">Choose one</option><option>Aviation finance and leasing</option><option>Family office or private household</option><option>Law or finance</option><option>Something else (say below)</option></select></label>
 <label><span>Years as a PA or EA</span><input name="years" required inputmode="numeric"></label>
@@ -60,8 +61,9 @@
 <label><span>The piece of work you're proudest of</span><textarea name="proudest" required></textarea></label>
 <label><span>What do you want to do next, and who for?</span><span class="hint">This matters more than your CV.</span><textarea name="wants" required></textarea></label>
 <label><span>LinkedIn profile (optional)</span><input name="linkedin" type="url" inputmode="url"></label>
+<label class="hp" aria-hidden="true"><span>Leave this empty</span><input name="website" tabindex="-1" autocomplete="off"></label>
 <div><button class="btn go" type="submit">Send my application</button></div>
-<p class="after" hidden>Your email should now be open with your application filled in. Press send, and attach your CV if you like. If nothing opened, <button type="button" class="btn" data-act="copy-application">Copy my application</button> and email it to <a href="mailto:hello@pahub.ai">hello@pahub.ai</a>.</p>
+<p class="after" role="status" hidden></p>
 </form>
 <p style="margin-top:14px;font-size:15px">How we use what you send: <a href="/privacy/">privacy notice</a>.</p>
 </div></section>
@@ -72,6 +74,6 @@
 <a class="endorse" href="https://nightingales.ai/"><img src="/assets/nightingale-bird-96.png" alt="" width="28" height="42"><span><span class="a">a</span> <span class="n">Nightingale</span></span></a>
 </div></footer>
 
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 </body>
 </html>
