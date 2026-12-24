@@ -37,7 +37,7 @@ def page(path, title, desc, body, brief=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script type="application/ld+json">{org}</script>
 </head>
 <body>
@@ -53,7 +53,7 @@ def page(path, title, desc, body, brief=None):
 <a class="endorse" href="https://nightingales.ai/"><img src="/assets/nightingale-bird-96.png" alt="" width="28" height="42"><span><span class="a">a</span> <span class="n">Nightingale</span></span></a>
 </div></footer>
 {cfg}
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 </body>
 </html>
 """
@@ -274,6 +274,7 @@ page("/for-pas/", "Apply as a PA | The PAHub Challenge | PAHub.ai",
 <p style="margin-top:12px">We open a small number of Challenge places at a time, starting with aviation finance and family offices. Tell us about yourself and we will reply when a place opens.</p>
 <form class="apply" id="apply">
 <label><span>Your name</span><input name="name" required autocomplete="name"></label>
+<label><span>Your email</span><input name="email" type="email" required autocomplete="email"></label>
 <label><span>Where you are based</span><input name="location" required autocomplete="address-level2"></label>
 <label><span>Your specialism</span><select name="specialism" required><option value="">Choose one</option><option>Aviation finance and leasing</option><option>Family office or private household</option><option>Law or finance</option><option>Something else (say below)</option></select></label>
 <label><span>Years as a PA or EA</span><input name="years" required inputmode="numeric"></label>
@@ -282,8 +283,9 @@ page("/for-pas/", "Apply as a PA | The PAHub Challenge | PAHub.ai",
 <label><span>The piece of work you're proudest of</span><textarea name="proudest" required></textarea></label>
 <label><span>What do you want to do next, and who for?</span><span class="hint">This matters more than your CV.</span><textarea name="wants" required></textarea></label>
 <label><span>LinkedIn profile (optional)</span><input name="linkedin" type="url" inputmode="url"></label>
+<label class="hp" aria-hidden="true"><span>Leave this empty</span><input name="website" tabindex="-1" autocomplete="off"></label>
 <div><button class="btn go" type="submit">Send my application</button></div>
-<p class="after" hidden>Your email should now be open with your application filled in. Press send, and attach your CV if you like. If nothing opened, <button type="button" class="btn" data-act="copy-application">Copy my application</button> and email it to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p class="after" role="status" hidden></p>
 </form>
 <p style="margin-top:14px;font-size:15px">How we use what you send: <a href="/privacy/">privacy notice</a>.</p>
 </div></section>""")
@@ -296,7 +298,7 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
 <h2>Who we are</h2>
 <p>PAHub.ai is run by Stephen O'Connor, based in Spain. He is responsible for your information (the data controller). Contact: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>What we collect</h2>
-<p>Only what you choose to send us: the brief you send by email, your application if you are a PA, and any emails, calls or documents that follow. This website does not use cookies, analytics or tracking. Fonts are loaded from Google Fonts, which sees your IP address when the page loads.</p>
+<p>Only what you choose to send us: the brief or application you send with the forms on this website, and any emails, calls or documents that follow. This website does not use cookies, analytics or tracking. Fonts are loaded from Google Fonts, which sees your IP address when the page loads.</p>
 <h2>Why we use it</h2>
 <ul><li>Clients: to understand the role, run your search and look after the placement.</li>
 <li>PAs: to assess your application, run the PAHub Challenge and put you forward for roles you want. We never share your details with a client without telling you first.</li></ul>
@@ -306,15 +308,16 @@ page("/privacy/", "Privacy | PAHub.ai", "How PAHub.ai uses the information you s
 <li>Records we must keep by law, such as invoices: legal obligation.</li></ul>
 <h2>Who we share it with</h2>
 <ul><li>A client, only for a role you have agreed to be put forward for. The client must use your information only for that role and delete it if they don't hire you.</li>
-<li>Service providers who help us run PAHub: Google Workspace (email and documents), GitHub (hosts this website, which stores no personal data), Google Fonts (see above) and Anthropic (the AI tools described below). They act on our instructions.</li>
+<li>Service providers who help us run PAHub: Cloudflare (receives and stores what you send with our forms), Google Workspace (email and documents), GitHub (hosts this website, which stores no personal data), Google Fonts (see above) and Anthropic (the AI tools described below). They act on our instructions.</li>
 <li>Some of these providers may process data outside the EU. When they do, it is protected by the EU's approved safeguards, such as the EU-US Data Privacy Framework or standard contractual clauses.</li>
 <li>We never sell your information.</li></ul>
 <h2 id="ai">How we use AI</h2>
 <ul><li>We use AI tools to help with research, drafting and organising searches and applications.</li>
 <li>A person makes every decision about who is shortlisted, put forward or certified. No decision about you is made by AI alone.</li>
-<li>The brief on this website is a set of fixed questions, not an AI chat. Your answers go to us by email.</li>
+<li>The brief on this website is a set of fixed questions, not an AI chat. When you press send, your answers are saved and emailed to us.</li>
 <li>If we ever use an AI-written message or an AI voice when talking with you, we say so clearly, for example "Steve (AI voice)".</li></ul>
 <h2>How long we keep it</h2>
+<p>The copy our form saves is deleted after 90 days. The email it sends us is kept for the times below.</p>
 <p>Client briefs: for as long as we work together and up to two years after. PA applications: for as long as you are on the roster or under consideration, and up to two years after our last contact. Ask us to delete your information at any time.</p>
 <h2>Your rights</h2>
 <p>You can ask to see, correct, delete or take a copy of your information, or object to how we use it, by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. You can also complain to your data protection authority. In Spain that is the Agencia Española de Protección de Datos (aepd.es).</p>

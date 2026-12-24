@@ -118,3 +118,8 @@ img.photo{display:block;width:100%;height:auto;aspect-ratio:1180/420;object-fit:
 @media(max-width:700px){img.photo{aspect-ratio:16/10;border-radius:12px}}
 .card.has-img{padding-top:0;overflow:hidden}
 .card-img{display:block;width:calc(100% + 44px);max-width:none;margin:0 -22px 10px;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--bbg)}
+
+.hp{position:absolute!important;left:-9999px}
+form.send{margin-top:4px}
+form.send textarea{min-height:80px}
+.after{font-weight:600;color:var(--hb)}
