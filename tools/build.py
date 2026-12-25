@@ -37,7 +37,7 @@ def page(path, title, desc, body, brief=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script type="application/ld+json">{org}</script>
 </head>
 <body>
@@ -48,8 +48,7 @@ def page(path, title, desc, body, brief=None):
 {body}
 </main>
 <footer class="band"><div class="wrap">
-<div><b>PAHub.ai</b> · Specialist PAs, found and looked after<br><a href="mailto:{EMAIL}">{EMAIL}</a></div>
-<div class="links"><a href="/for-pas/">Apply as a PA</a><a href="https://stephenoconnor.ai/help/?from=pahub">Not buying? You can still help</a><a href="/privacy/">Privacy</a></div>
+<nav class="links" aria-label="Footer"><span>© 2026 PAHub.ai</span><a href="/about/">About</a><a href="/privacy/">Privacy</a></nav>
 <a class="endorse" href="https://nightingales.ai/"><img src="/assets/nightingale-bird-96.png" alt="" width="28" height="42"><span><span class="a">a</span> <span class="n">Nightingale</span></span></a>
 </div></footer>
 {cfg}
@@ -359,6 +358,14 @@ page("/challenge/", "The PAHub Challenge | How we vet every PA | PAHub.ai",
 <p style="margin-top:14px">Are you a senior PA? <a href="/for-pas/">Take the Challenge</a>.</p>
 </div></section>""")
 
+# ---------------- About
+page("/about/", "About | PAHub.ai", "Who runs PAHub.ai, how to reach us, and other ways to help.",
+     f"""<section class="band"><div class="wrap narrow"><h1 style="color:var(--hb)">About PAHub.ai</h1><p style="margin:12px 0 18px">Specialist PAs, found and looked after. We search for the person, and we stay in touch once they start.</p><p><a class="btn go" href="/#brief">Start a brief</a></p>
+<h2 style="margin-top:32px">Who runs it</h2><p style="margin-top:8px">Stephen O'Connor, Coalte Coworking, Calle del Marqués de Molins 22, Alicante, Spain.</p>
+<h2 style="margin-top:28px">Contact us</h2><p style="margin-top:8px"><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+<h2 style="margin-top:28px">Are you a PA?</h2><p style="margin-top:8px"><a href="/for-pas/">Apply as a PA</a></p>
+<h2 style="margin-top:28px">Not hiring? You can still help</h2><p style="margin-top:8px"><a href="https://nightingales.ai/help/?from=pahub">See the ways to help</a></p></div></section>""")
+
 # ---------------- 404
 page("/404.html", "Page not found | PAHub.ai", "Page not found.",
      """<section class="band"><div class="wrap narrow"><h1 style="color:var(--hb)">That page isn't here</h1><p style="margin:12px 0 18px">The address may have changed. Tell us who you need and we will take it from there.</p><p><a class="btn go" href="/#brief">Start a brief</a></p><p style="margin-top:16px"><a href="/for-pas/">I'm a PA looking for work</a></p></div></section>""")
@@ -370,7 +377,7 @@ page("/404.html", "Page not found | PAHub.ai", "Page not found.",
 (ROOT / ".nojekyll").touch()  # GitHub Pages hides folders that start with a dot without this
 
 # ---------------- robots, sitemap, CNAME
-urls = ["/", "/aircraft-leasing-pa/", "/family-office-pa/", "/for-pas/", "/challenge/", "/privacy/"]
+urls = ["/", "/aircraft-leasing-pa/", "/family-office-pa/", "/for-pas/", "/challenge/", "/about/", "/privacy/"]
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                   "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{UPDATED}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

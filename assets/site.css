@@ -102,13 +102,13 @@ footer{background:var(--w);color:var(--tb);font-size:16px;border-top:1px solid v
 footer.band{padding-block:24px}
 footer a{color:var(--hb)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;align-items:center}
-footer .links{display:flex;gap:8px 20px;flex-wrap:wrap}
+footer .links{display:flex;gap:0 20px;flex-wrap:wrap;align-items:center}footer .links a{display:inline-flex;align-items:center;min-height:44px}
 footer a.endorse{display:inline-flex;align-items:flex-start;gap:6px;color:var(--tb);font-size:16px;line-height:16px;text-decoration:none;min-height:44px;padding:1px 2px}
 .endorse img{width:28px;height:42px;display:block}
 .endorse>span{margin-top:10px}
 .endorse .a{font-weight:400}
 .endorse .n{font-weight:600}
-@media(max-width:700px){footer .wrap{flex-direction:column;align-items:flex-start}footer a.endorse{align-self:center}.endorse img{width:24px;height:36px}.endorse>span{margin-top:7px}}
+@media(max-width:700px){footer .wrap{flex-direction:column;align-items:flex-start}footer a.endorse{align-self:flex-start}footer .wrap{gap:4px}footer .links span{width:100%}.endorse img{width:24px;height:36px}.endorse>span{margin-top:7px}}
 @media(prefers-reduced-motion:reduce){.prog i{transition:none}}
 .hero .chat a:not(.btn){color:var(--hb)}
 @media(max-width:700px){html,body{font-size:16px}}
