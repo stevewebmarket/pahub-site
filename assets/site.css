@@ -28,7 +28,7 @@ nav.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:
 nav.top ul{list-style:none;margin:0;padding:0;display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center}
 nav.top ul a{color:var(--hb);text-decoration:none;font-size:16px;padding:8px 0;display:inline-block}
 nav.top ul a:hover,nav.top ul a[aria-current]{text-decoration:underline;text-underline-offset:4px}
-nav.top ul a.cta{color:var(--w);background:var(--hb);padding:8px 16px;border-radius:22px;font-weight:600;text-decoration:none}
+nav.top ul a.cta{color:var(--hb);background:var(--gbg);border:1px solid #2F7D40;padding:8px 16px;border-radius:12px;font-weight:600;text-decoration:none}
 .hero{background:var(--hb);color:var(--w)}
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:start}
 @media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr);gap:26px}}
@@ -47,10 +47,10 @@ nav.top ul a.cta{color:var(--w);background:var(--hb);padding:8px 16px;border-rad
 .msg.ai{background:var(--bbg);align-self:flex-start;border-bottom-left-radius:4px}
 .msg.me{background:var(--hb);color:var(--w);align-self:flex-end;border-bottom-right-radius:4px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button,.btn{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #c9d7e8;background:var(--w);color:var(--hb);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
-.chips button:hover,.btn:hover{border-color:var(--hb)}
-.btn.go{background:var(--hb);border-color:var(--hb);color:var(--w);font-weight:600;background-image:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0))}
-.btn.go:hover{background-image:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,0))}
+.chips button,.btn{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--hb);background:var(--bbg);color:var(--hb);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.chips button:hover,.btn:hover{background:#D6E4F2}
+.btn.go{background:var(--gbg);border:2px solid #2F7D40;color:var(--hb);font-weight:600}
+.btn.go:hover{background:#D9EFDD}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--ag);outline-offset:2px}
 .brief{background:var(--gbg);border-radius:12px;padding:14px 16px;font-size:15px}
 .brief dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:8px 0 0}
